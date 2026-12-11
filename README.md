@@ -1,4 +1,5 @@
 # Abeniy 个人网站
+https://abeniy.github.io/
 
 中文个人作品与成长记录网站。
 
